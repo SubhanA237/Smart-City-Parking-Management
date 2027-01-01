@@ -215,8 +215,6 @@ sensorworking=true;
 class ParkingSensor:public sensor
 {
 private:
-int sensorID;
-bool sensorWorking;
 bool vehicleDetected;
 public:
 ParkingSensor(int id):Sensor (id)

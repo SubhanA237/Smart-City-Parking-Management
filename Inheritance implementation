@@ -201,23 +201,26 @@ cout << "Available Spots: "
 << endl;
 }
 };
-class Sensor{
+// PARENT CLASS: Sensor
+class Sensor
+{
 protected:
-int sensorid;
-bool sensor working;
+int sensorID;
+bool sensorWorking;
 public:
-Sensor(int id){
-sensorid=id;
-sensorworking=true;
+Sensor(int id)
+{
+sensorID = id;
+sensorWorking = true;
 }
 };
-// CLASS 4:ParkingSensor
-class ParkingSensor:public sensor
+// CHILD CLASS: ParkingSensor
+class ParkingSensor : public Sensor
 {
 private:
 bool vehicleDetected;
 public:
-ParkingSensor(int id):Sensor (id)
+ParkingSensor(int id) : Sensor(id)
 {
 vehicleDetected = false;
 }
